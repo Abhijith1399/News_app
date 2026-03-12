@@ -1,0 +1,85 @@
+.signals-container {
+  padding: 30px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+.signals-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  background: #1f3c88;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter-buttons {
+  margin: 20px 0;
+}
+
+.filter-buttons button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ddd;
+}
+
+.filter-buttons button.active {
+  background: #7c3aed;
+  color: white;
+}
+
+.signals-list {
+  display: grid;
+  gap: 15px;
+}
+
+.signal-card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.signal-card:hover {
+  transform: translateY(-3px);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: gray;
+  margin-bottom: 8px;
+}
+
+.sentiment {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.signal-card.positive {
+  border-left: 5px solid green;
+}
+
+.signal-card.neutral {
+  border-left: 5px solid orange;
+}
+
+.signal-card.negative {
+  border-left: 5px solid red;
+}
+.signals-list-container {
+  max-height: 600px; /* Adjust height as needed */
+  overflow: hidden;
+  position: relative;
+}

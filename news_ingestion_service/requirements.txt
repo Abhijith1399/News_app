@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+requests
+apscheduler
+gliner
+torch
+pydantic
+apscheduler==3.10.4

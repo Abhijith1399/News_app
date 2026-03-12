@@ -1,0 +1,164 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #1e3a8a, #312e81);
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+}
+
+.panel-title {
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.drawer {
+  margin-top: 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.drawer.open {
+  max-height: 200px;
+}
+
+.logout-btn,
+.refresh-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+}
+
+.logout-btn {
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+}
+
+.refresh-btn {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+/* Content */
+.content {
+  margin-left: 240px;
+  padding: 25px 35px;
+  width: calc(100% - 240px);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.main-heading {
+  font-size: 30px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #00c6ff, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Top Section */
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.circle-container {
+  display: flex;
+  gap: 30px;
+}
+
+.circle-card {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.circle-card.blue {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.circle-card.purple {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+}
+
+.circle-card.green {
+  background: linear-gradient(135deg, #00ff94, #00c853);
+}
+
+.chart-container {
+  flex: 1;
+}
+
+/* TABLE */
+.table-scroll {
+  flex: 1;
+  min-height: 0; /* CRITICAL FOR FLEX SCROLL */
+  overflow-y: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: #1e293b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(90deg, #00c6ff, #7c3aed);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+tr:hover {
+  background: rgba(255,255,255,0.05);
+}
+.signals-btn {
+  background: linear-gradient(135deg, #1f3c88, #7c3aed);
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.signals-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
